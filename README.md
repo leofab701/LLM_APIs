@@ -32,26 +32,13 @@ The repository contains exploratory experiments rather than an automated benchma
 
 ## Relationship to AI safety and robustness
 
-This study motivates research into security-sensitive failure modes in generated software, the distinction between functional correctness and security correctness, sensitivity to prompt changes, and evidence-based evaluation of code-generating models. It does not establish formal safety guarantees or demonstrate adversarial robustness.
+This study motivates research into security-sensitive failure modes in generated software, the distinction between functional correctness and security correctness, sensitivity to prompt changes, and evidence-based evaluation of code-generating models.
 
-## Reproducibility and limitations
 
-This repository is an archival collection of experimental documentation. It does not currently include standalone source code, a machine-readable prompt dataset, pinned model and dependency configurations, a runnable evaluation harness, or aggregated quantitative security metrics.
-
-Generated code should be reviewed and tested in an isolated environment before use. The project is not a production-ready API generator or security certification tool.
-
-## Potential future extensions (not implemented)
-
-1. Recover original prompt text, generated code and inference settings where available and appropriate to share.
-2. Define a fixed set of benign API tasks with functional and security requirements.
-3. Evaluate repeated generations using unit tests, static analysis and manual review, recording model versions and sampling parameters.
-4. Publish machine-readable results with uncertainty estimates and documented limitations.
 
 ## Related research
 
 - [LLM-based network log anomaly detection](https://github.com/leofab701/LLM_Network_log): empirical zero-shot classification and failure analysis.
 - [Synthetic data generation under controlled corruption](https://github.com/leofab701/SYNTHETIC_DATA): collaborative generative-model robustness study with a standalone PyTorch TabDDPM implementation.
 
-## Status
 
-Academic exploratory research; not a peer-reviewed publication. No software license is specified.
