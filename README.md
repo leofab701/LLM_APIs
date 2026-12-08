@@ -17,7 +17,7 @@ The project investigated CodeLlama-generated API code through exploratory experi
 - Investigate deployment and memory constraints in the inference environment.
 - Consider security robustness, coding practices and consistency as evaluation objectives.
 
-These are study objectives, not claims of statistically established effects. The repository preserves experimental exhibits rather than a complete automated benchmark.
+The repository contains exploratory experiments rather than an automated benchmark.
 
 ## Repository contents
 
@@ -28,7 +28,7 @@ These are study objectives, not claims of statistically established effects. The
 | [Server_Full_Memory.png](Server_Full_Memory.png) | Memory constraint screenshot |
 | [First_Prompt.pdf](First_Prompt.pdf) | First prompt and model response exhibit |
 | [Second_Prompt.pdf](Second_Prompt.pdf) | Second prompt and model response exhibit |
-| [Python_OK_No_Java.pdf](Python_OK_No_Java.pdf) | Additional experimental exhibit, retained under its original filename |
+| [Python_OK_No_Java.pdf](Python_OK_No_Java.pdf) | Additional experimental exhibit |
 
 ## Relationship to AI safety and robustness
 
@@ -36,7 +36,7 @@ This study motivates research into security-sensitive failure modes in generated
 
 ## Reproducibility and limitations
 
-This repository is an archival collection of experimental documentation. It does not currently include standalone source code, a machine-readable prompt dataset, pinned model and dependency configurations, a runnable evaluation harness, or aggregated quantitative security metrics. The exhibits have not been independently re-evaluated for this documentation revision. No quantitative conclusions are asserted here.
+This repository is an archival collection of experimental documentation. It does not currently include standalone source code, a machine-readable prompt dataset, pinned model and dependency configurations, a runnable evaluation harness, or aggregated quantitative security metrics.
 
 Generated code should be reviewed and tested in an isolated environment before use. The project is not a production-ready API generator or security certification tool.
 
@@ -54,4 +54,4 @@ Generated code should be reviewed and tested in an isolated environment before u
 
 ## Status
 
-Academic exploratory research; not a peer-reviewed publication. No software license is specified. The README was expanded to clarify the scope and evidence available without introducing new experimental findings.
+Academic exploratory research; not a peer-reviewed publication. No software license is specified.
